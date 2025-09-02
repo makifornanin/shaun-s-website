@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaun's Website</title>
+    <link rel="stylesheet" href="property.css">
+    
+</head>
+<body>
+    <nav>
+    <div class="lugu">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <!-- simple 3 lines -->
+        <span></span><span></span><span></span>
+        </button>
+        <img src="./assets/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./property.html">Properties</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+    </ul>
+
+    <div class="cta">
+        <button class="button-nav" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="./index.html">Home</a>
+        <a href="./property.html">Properties</a>
+        <a href="./contact.html">Contact</a>
+        <button class="mobile-cta" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- background dimmer when menu is open -->
+    <div class="nav-dim" hidden></div>
+    </nav>
+
+    <section class="hero">
+        <h1>Rockwell Properties</h1>
+    </section>
+    <!-- toolbar row ABOVE the filters + cards -->
+    <div class="property-toolbar">
+    <span class="pt-left">Filter</span>
+    <span class="pt-mid">Results</span>
+    <span class="pt-right" id="results-count">Showing all results</span>
+    </div>
+
+
+    <!-- Mobile-only controls (hidden on larger screens via CSS) -->
+    <div class="mobile-controls" hidden>
+    <button class="filter-toggle" aria-expanded="false" aria-controls="mobile-filters">Filters</button>
+    <span class="result-count" id="results-count-mobile">Showing all results</span>
+    </div>
+
+    <div class="property-search">
+    <aside class="filters" id="mobile-filters">
+    <form class="filter-form">
+        <!-- Search -->
+        <div class="filter-group">
+        <label for="search">Search a Property</label>
+        <input type="text" id="search" name="search" placeholder="Enter property name">
+        </div>
+
+        <!-- Location -->
+        <div class="filter-group">
+        <label for="location">Location</label>
+        <select id="location" name="location">
+            <option value="">All Locations</option>
+            <option value="Makati">Makati</option>
+            <option value="Muntinlupa">Muntinlupa</option>
+            <option value="Quezon City">Quezon City</option>
+            <option value="Bulacan">Bulacan</option>
+        </select>
+        </div>
+
+        <!-- Property Type -->
+        <fieldset class="filter-group">
+        <legend>Property Type</legend>
+        <label><input type="checkbox" name="type" value="condominium"> Condominiums</label>
+        <label><input type="checkbox" name="type" value="residential-lot"> Residential lots</label>
+        <label><input type="checkbox" name="type" value="house-and-lot"> House and lots</label>
+        </fieldset>
+
+        <!-- Property Availability -->
+        <fieldset class="filter-group">
+        <legend>Property Availability</legend>
+        <label><input type="checkbox" name="availability" value="launching-soon"> Launching Soon</label>
+        <label><input type="checkbox" name="availability" value="move-in-ready"> Move‑In Ready</label>
+        <label><input type="checkbox" name="availability" value="newly-launched"> Newly Launched</label>
+        <label><input type="checkbox" name="availability" value="pre-selling"> Pre‑Selling</label>
+        </fieldset>
+
+        <!-- Price -->
+        <div class="filter-group">
+        <label for="price">Price</label>
+        <div class="price-input">
+            <span class="currency-prefix">PHP</span>
+            <input type="text" id="price" name="price" inputmode="numeric" pattern="[0-9]*" placeholder="0">
+        </div>
+        </div>
+
+        <!-- Amenities -->
+        <fieldset class="filter-group amenities">
+        <legend>Amenities</legend>
+        <label><input type="checkbox" name="amenity" value="amenity"> Amenity Deck</label>
+        <label><input type="checkbox" name="amenity" value="func"> Function Room</label>
+        <label><input type="checkbox" name="amenity" value="pool"> Pool</label>
+        <label><input type="checkbox" name="amenity" value="gym"> Gym</label>
+        <label><input type="checkbox" name="amenity" value="clubhouse"> Clubhouse</label>
+        <label><input type="checkbox" name="amenity" value="floating"> Floating Corridors</label>
+        <label><input type="checkbox" name="amenity" value="cowork"> Co-Working Space</label>
+        <label><input type="checkbox" name="amenity" value="shuttle"> Shuttle Service</label>
+        <label><input type="checkbox" name="amenity" value="court"> Multi-purpose Court</label>
+        <label><input type="checkbox" name="amenity" value="lawn"> Great Lawn</label>
+        <label><input type="checkbox" name="amenity" value="lobby"> Lobby</label>
+        <label><input type="checkbox" name="amenity" value="library"> Library</label>
+        <label><input type="checkbox" name="amenity" value="dropoff"> Drop Off Area</label>
+        <label><input type="checkbox" name="amenity" value="playarea"> Children’s Play Area</label>
+        <label><input type="checkbox" name="amenity" value="yoga"> Yoga and Dance Studio</label>
+        <label><input type="checkbox" name="amenity" value="rooftop"> Rooftop Deck</label>
+        <label><input type="checkbox" name="amenity" value="ecar"> Electric Vehicle Charging Station</label>
+        </fieldset>
+
+
+        <!-- Reset button -->
+        <div class="filter-group">
+        <button type="reset">Reset</button>
+        </div>
+    </form>
+    </aside>
+
+
+    <section class="results">
+    <div class="results-grid">
+
+        <!-- EDADES WEST -->
+        <article class="property-card"
+        data-name="Edades West"
+        data-location="Makati"
+        data-type="condominium"
+        data-availability="pre-selling"
+        data-price-min="63000000" data-price-max="267000000"
+        data-amenities="amenity,pool,gym,rooftop,dropoff,playarea,func,yoga,rooftop,ecar,library">
+        <img src="./assets/edades.png" alt="Proscenium at Rockwell" class="prop-img">
+        <h3 class="prop-name">Edades West</h3>
+        <p class="prop-location">Makati</p>
+        <a href="./edades.html" class="card-link" aria-label="Open Edades West"></a>
+        </article>
+
+        <!-- THE ARTON -->
+        <article class="property-card"
+        data-name="The Arton by Rockwell"
+        data-location="Quezon City"
+        data-type="condominium"
+        data-availability="pre-selling"
+        data-price-min="7000000" data-price-max="21000000"
+        data-amenities="amenity,pool,cowork,shuttle,gym,func,lobby,court,lawn">
+        <img src="./assets/arton.png" alt="The Arton by Rockwell" class="prop-img">
+        <h3 class="prop-name">The Arton by Rockwell</h3>
+        <p class="prop-location">Quezon City</p>
+        <a href="./arton.html" class="card-link" aria-label="Open Arton"></a>
+        </article>
+
+        <!-- SAMANEAN -->
+        <article class="property-card"
+        data-name="The Samanean at Paradise Farms"
+        data-location="Bulacan"
+        data-type="residential-lot,house-and-lot"
+        data-availability="launching-soon"
+        data-price-min="8500000" data-price-max="18000000"
+        data-amenities="playarea">
+        <img src="./assets/samanean.png" alt="The Samanean at Paradise Farms" class="prop-img">
+        <h3 class="prop-name">The Samanean at Paradise Farms</h3>
+        <p class="prop-location">Bulacan</p>
+        <a href="./samanean.html" class="card-link" aria-label="Open Samanean"></a>
+        </article>
+
+        <!-- FORDHAM -->
+        <article class="property-card"
+        data-name="East Bay Residences Fordham Tower"
+        data-location="Muntinlupa"
+        data-type="condominium"
+        data-availability="move-in-ready"
+        data-price-min="6000000" data-price-max="36000000"
+        data-amenities="amenity,pool,func,gym,clubhouse,floating">
+        <img src="./assets/fordham.png" alt="East Bay Residences Fordham Tower" class="prop-img">
+        <h3 class="prop-name">East Bay Residences Fordham Tower</h3>
+        <p class="prop-location">Muntinlupa</p>
+        <a href="./eastbayfordham.html" class="card-link" aria-label="Open Fordham"></a>
+        </article>
+
+        <!-- LARSEN -->
+        <article class="property-card"
+        data-name="East Bay Residences Larsen Tower"
+        data-location="Muntinlupa"
+        data-type="condominium"
+        data-availability="newly-launched"
+        data-price-min="6000000" data-price-max="36000000"
+        data-amenities="amenity,pool,func,gym,clubhouse,floating">
+        <img src="./assets/larsen.png" alt="East Bay Residences Larsen Tower" class="prop-img">
+        <h3 class="prop-name">East Bay Residences Larsen Tower</h3>
+        <p class="prop-location">Muntinlupa</p>
+        <a href="./eastbaylarsen.html" class="card-link" aria-label="Open Larsen"></a>
+        </article>
+
+    </div>
+    </section>
+
+
+    </div>
+
+
+    <footer>
+        <p>&copy; 2025 Shaun's Website.</p>
+    </footer>
+
+    <script src="property.js"></script>
+</body>

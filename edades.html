@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaun's Website</title>
+    <link rel="stylesheet" href="edades.css">
+</head>
+<body>
+    <nav>
+    <div class="lugu">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+
+        <span></span><span></span><span></span>
+        </button>
+        <img src="./assets/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./property.html">Properties</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+    </ul>
+
+    <div class="cta">
+        <button class="button-nav" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="./index.html">Home</a>
+        <a href="./property.html">Properties</a>
+        <a href="./contact.html">Contact</a>
+        <button class="mobile-cta" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+
+    <div class="nav-dim" hidden></div>
+    </nav>
+
+    <section class="hero">
+        <figure class="hero-media">
+            <img src="./assets/edades/edades.png" alt="Exterior view of the property at sunset">
+        </figure>
+
+        <div class="hero-banner-text">
+            <h1 class="hero-title">EDADES</h1>
+            <p class="hero-sub">WEST</p>
+        </div>
+    </section>
+
+    <section class="desc">
+        <div class="intro-inner fade-in-on-scroll">
+            <p>
+                Experience refined living at Edades West in Rockwell Center, Makati where elegance meets innovation. With spacious balcony units, future ready amenities, and a wellness inspired foyer, this iconic tower offers exclusivity and comfort just steps away from Power Plant Mall and the Rockwell Club.
+            </p>
+        </div>
+    </section>
+
+    <section class="facts " aria-label="Property facts">
+        <div class="facts-inner">
+            <!-- LEFT: 2x2 quick facts -->
+            <div class="facts-left fade-in-on-scroll">
+                <!-- 1) Property Size -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <!-- Icon slot -->
+                        <h3 class="fact-title">Property Size</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>1 residential tower<br>217 units</p>
+                    </div>
+                </article>
+
+                <!-- 2) Property Features -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">Property Features</h3>
+                    </div>
+                    <div class="fact-body">
+                        <ul class="fact-list">
+                            <li>Low-emissivity coated</li>
+                            <li>Glass windows</li>
+                            <li>Heated amenity pool</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 3) No. of Floors -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">No. of Floors</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>
+                            47 floors
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 4) Price Range -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">Price Range</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>PHP 63M – 267M</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- RIGHT: Unit Types -->
+            <aside class="facts-right fade-in-on-scroll" aria-label="Unit types">
+                <header class="unit-header">
+                    <h3 class="unit-title">Unit Types</h3>
+                </header>
+
+                <ul class="unit-list">
+                    <li class="unit-row">
+                        <span class="unit-name">2BR</span>
+                        <span class="unit-size">100 – 137 sqm</span>
+                        <span class="unit-ft">1,076 – 1,474 sqft</span>
+                    </li>
+                    <li class="unit-row">
+                        <span class="unit-name">3BR</span>
+                        <span class="unit-size">161 – 260 sqm</span>
+                        <span class="unit-ft">1,733 – 2,798 sqft</span>
+                    </li>
+                    <li class="unit-row">
+                        <span class="unit-name">3BR Garden Units</span>
+                        <span class="unit-size">227 – 274 sqm</span>
+                        <span class="unit-ft">2,443 – 2,949 sqft</span>
+                    </li>
+                    <li class="unit-row">
+                        <span class="unit-name">3BR Penthouse Units</span>
+                        <span class="unit-size">233 – 248 sqm</span>
+                        <span class="unit-ft">2,507 – 2,669 sqft</span>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <section class="units" id="the-arton">
+        <h1>Edades West</h1>
+
+        <!-- Tab list -->
+        <div class="tabs" role="tablist" aria-label="Units & Details">
+            <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-site" id="tab-site" data-tab="site">Unit Types</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="panel-interior" id="tab-interior" data-tab="interior">Unit Interior</button>
+        </div>
+
+        <!-- Panels -->
+        <div class="panels">
+
+            <!-- Unit Types -->
+            <div class="panel is-active" role="tabpanel" id="panel-site" aria-labelledby="tab-site">
+                <div class="grid">
+                    <figure class="card">
+                        <img src="./assets/edades/a.png" alt="Studio unit plan">
+                        <figcaption>Two Bedroom Unit E</figcaption>
+                    </figure>
+                    <figure class="card">
+                        <img src="./assets/edades/b.png" alt="1-bedroom unit plan">
+                        <figcaption>Two Bedroom Unit F</figcaption>
+                    </figure>
+                    <figure class="card">
+                        <img src="./assets/edades/c.png" alt="2-bedroom unit plan">
+                        <figcaption>Three Bedroom Unit A</figcaption>
+                    </figure>
+                    <figure class="card">
+                        <img src="./assets/edades/d.png" alt="3-bedroom unit plan">
+                        <figcaption>Three Bedroom Unit D</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- Unit Interior -->
+            <div class="panel" role="tabpanel" id="panel-interior" aria-labelledby="tab-interior">
+                <div class="carousel">
+                    <div class="carousel-nav">
+                        <button id="prev-interior" class="arrow" aria-label="Previous slide">‹</button>
+                        <button id="next-interior" class="arrow" aria-label="Next slide">›</button>
+                    </div>
+
+                    <!-- Slide 1 -->
+                    <div class="slide is-showing" data-title="Master Bedroom">
+                        <img src="./assets/edades/interior/masterb.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Living Room">
+                        <img src="./assets/edades/interior/livingr.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Kitchen">
+                        <img src="./assets/edades/interior/kitchen.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Dining Area">
+                        <img src="./assets/edades/interior/dining.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Living Room">
+                        <img src="./assets/edades/interior/livingr2.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Bedroom">
+                        <img src="./assets/edades/interior/bedr.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Bedroom">
+                        <img src="./assets/edades/interior/bedr2.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Balcony">
+                        <img src="./assets/edades/interior/balcony.png" alt="property interior">
+                    </div>
+                </div>
+
+                <div class="image-title" id="interior-title"></div>
+                <div class="dots" id="interior-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location" id="location">
+    <h2>Visit Us</h2>
+    
+    <div class="map-embed">
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.5795622040628!2d121.0323978751516!3d14.566019185916227!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c90033f600f1%3A0xb0a13da29390d2c9!2sEdades%20West!5e0!3m2!1sen!2sph!4v1756200504016!5m2!1sen!2sph"
+        class="gmap"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Edades West on Google Maps">
+        </iframe>
+    </div>
+        <div class="map-actions">
+        <!-- Opens the pin at Edades West -->
+        <a href="https://www.google.com/maps?q=14.56633,121.03485" target="_blank" rel="noopener">
+            Open in Google Maps
+        </a>
+        <span aria-hidden="true">·</span>
+        <!-- Directions to the correct spot -->
+        <a href="https://www.google.com/maps/dir/?api=1&destination=14.56633,121.03485" target="_blank" rel="noopener">
+            Get Directions
+        </a>
+        </div>
+
+    </section>
+
+
+    <section class="amenities-manual">
+        <h2 class="amenities-title">Amenities</h2>
+
+        <div class="hc-wrap">
+            <div class="hc" id="amenitiesHc">
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/yoga.png" alt="Amenities">
+                    <h3>Yoga and Dance Studio</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/Fitness.png" alt="Amenities">
+                    <h3>Fitness Facilty</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/rooftop.png" alt="Amenities">
+                    <h3>Rooftop Deck</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/ecar.png" alt="Amenities">
+                    <h3>Electric Vehicle Charging Provision</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/library.png" alt="Amenities">
+                    <h3>Library and Lounge Areas</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/dropoff.png" alt="Amenities">
+                    <h3>Drop Off Area</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/amenity.png" alt="Amenities">
+                    <h3>Amenity Deck</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/lounge.png" alt="Amenities">
+                    <h3>Lounge and Children's Play Area</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/edades/amenities/privatefunc.png" alt="Amenities">
+                    <h3>Private Function Room</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-inner fade-in-on-scroll">
+            <h2>See Edades up close</h2>
+            <p>Schedule a private viewing or request a brochure. Get availability, pricing, and payment options.</p>
+            <button class="cta-btn" id="ctaBtn" type="button" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Ready to Visit</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shaun's Website.</p>
+    </footer>
+
+    <script src="arton.js"></script>
+</body>
+</html>

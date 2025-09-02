@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaun's Website</title>
+    <link rel="stylesheet" href="arton.css">
+</head>
+<body>
+    <nav>
+    <div class="lugu">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <!-- simple 3 lines -->
+        <span></span><span></span><span></span>
+        </button>
+        <img src="./assets/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./property.html">Properties</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+    </ul>
+
+    <div class="cta">
+        <button class="button-nav" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="./index.html">Home</a>
+        <a href="./property.html">Properties</a>
+        <a href="./contact.html">Contact</a>
+        <button class="mobile-cta" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- background dimmer when menu is open -->
+    <div class="nav-dim" hidden></div>
+    </nav>
+
+    <section class="hero">
+        <figure class="hero-media">
+            <img src="./assets/arton.png" alt="Exterior view of the property at sunset">
+        </figure>
+
+        <div class="hero-banner-text">
+            <span class="hero-eyebrow">THE</span>
+            <h1 class="hero-title">ARTON</h1>
+            <p class="hero-sub">BY ROCKWELL</p>
+        </div>
+    </section>
+
+    <section class="desc">
+        <div class="intro-inner fade-in-on-scroll">
+            <p>
+                Thrive in a nurturing community in Katipunan with 80% open space, expansive amenities, and close access to top schools in Quezon City. It offers modern living designed for comfort, security, and everyday ease.
+            </p>
+        </div>
+    </section>
+
+    <section class="facts " aria-label="Property facts">
+        <div class="facts-inner">
+            <!-- LEFT: 2x2 quick facts -->
+            <div class="facts-left fade-in-on-scroll">
+                <!-- 1) Property Size -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <!-- Icon slot -->
+                        <h3 class="fact-title">Property Size</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>1.9 hectares (4.6 acres)<br>3 residential towers</p>
+                    </div>
+                </article>
+
+                <!-- 2) Property Features -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">Property Features</h3>
+                    </div>
+                    <div class="fact-body">
+                        <ul class="fact-list">
+                            <li>Residential towers</li>
+                            <li>80% open space</li>
+                            <li>Exclusive shuttle service</li>
+                            <li>Co-working space</li>
+                            <li>Amenity deck</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 3) No. of Floors -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">No. of Floors</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>
+                            Arton West | 24 floors<br>
+                            Arton North | 28 floors<br>
+                            Arton East | 32 floors
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 4) Price Range -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">Price Range</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>PHP 7M – 21M</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- RIGHT: Unit Types -->
+            <aside class="facts-right fade-in-on-scroll" aria-label="Unit types">
+                <header class="unit-header">
+                    <h3 class="unit-title">Unit Types</h3>
+                </header>
+
+                <ul class="unit-list">
+                    <li class="unit-row">
+                        <span class="unit-name">Studio</span>
+                        <span class="unit-size">24 – 29 sqm</span>
+                        <span class="unit-ft">258 – 312 sqft</span>
+                    </li>
+                    <li class="unit-row">
+                        <span class="unit-name">1BR</span>
+                        <span class="unit-size">37 – 49 sqm</span>
+                        <span class="unit-ft">398 – 527 sqft</span>
+                    </li>
+                    <li class="unit-row">
+                        <span class="unit-name">2BR</span>
+                        <span class="unit-size">64 – 86 sqm</span>
+                        <span class="unit-ft">689 – 926 sqft</span>
+                    </li>
+                    <li class="unit-row">
+                        <span class="unit-name">3BR</span>
+                        <span class="unit-size">84 – 130 sqm</span>
+                        <span class="unit-ft">904 – 1,340 sqft</span>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <section class="units" id="the-arton">
+        <h1>The Arton</h1>
+
+        <!-- Tab list -->
+        <div class="tabs" role="tablist" aria-label="Units & Details">
+            <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-site" id="tab-site" data-tab="site">Site Dev’t Plan</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="panel-types" id="tab-types" data-tab="types">Unit Types</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="panel-interior" id="tab-interior" data-tab="interior">Unit Interior</button>
+        </div>
+
+        <!-- Panels -->
+        <div class="panels">
+            <!-- Site Dev’t Plan -->
+            <div class="panel is-active" role="tabpanel" id="panel-site" aria-labelledby="tab-site">
+                <img src="./assets/arton/site.png" alt="Site development plan of The Arton" class="hero-img">
+            </div>
+
+            <!-- Unit Types -->
+            <div class="panel" role="tabpanel" id="panel-types" aria-labelledby="tab-types">
+                <div class="grid">
+                    <figure class="card">
+                        <img src="./assets/arton/studio.png" alt="Studio unit plan">
+                        <figcaption>Studio</figcaption>
+                    </figure>
+                    <figure class="card">
+                        <img src="./assets/arton/oneb.png" alt="1-bedroom unit plan">
+                        <figcaption>One Bedroom</figcaption>
+                    </figure>
+                    <figure class="card">
+                        <img src="./assets/arton/twob.png" alt="2-bedroom unit plan">
+                        <figcaption>Two Bedroom</figcaption>
+                    </figure>
+                    <figure class="card">
+                        <img src="./assets/arton/treeb.png" alt="3-bedroom unit plan">
+                        <figcaption>Three Bedroom</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- Unit Interior -->
+            <div class="panel" role="tabpanel" id="panel-interior" aria-labelledby="tab-interior">
+                <div class="carousel">
+                    <div class="carousel-nav">
+                        <button id="prev-interior" class="arrow" aria-label="Previous slide">‹</button>
+                        <button id="next-interior" class="arrow" aria-label="Next slide">›</button>
+                    </div>
+
+                    <!-- Slide 1 -->
+                    <div class="slide is-showing" data-title="One Bedroom | Master Bedroom">
+                        <img src="./assets/arton/interior/onebedmaster.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="One Bedroom | Living and Dining Area">
+                        <img src="./assets/arton/interior/onbdin.png" alt="property interior">
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="slide" data-title="Two Bedroom | Master Bedroom">
+                        <img src="./assets/arton/interior/twobmaster.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Two Bedroom | Living and Dining Area">
+                        <img src="./assets/arton/interior/twobdining.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Three Bedroom | Master Bedroom">
+                        <img src="./assets/arton/interior/treeb.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Three Bedroom | Living and Dining Area">
+                        <img src="./assets/arton/interior/treebdining.png" alt="property interior">
+                    </div>
+
+                    <div class="slide" data-title="Studio | Bedroom and Living Area">
+                        <img src="./assets/arton/interior/studio.png" alt="property interior">
+                    </div>
+                </div>
+
+                <div class="image-title" id="interior-title"></div>
+                <div class="dots" id="interior-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location" id="location">
+        <h2>Visit Us</h2>
+        <div class="map-embed">
+            <iframe
+                class="gmap"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3860.4262118831016!2d121.074992!3d14.631731!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b786e261614b%3A0xf63e9c8a7e0c4c89!2sThe%20Arton%20by%20Rockwell!5e0!3m2!1sen!2sph!4v1755956329090!5m2!1sen!2sph"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="The Arton by Rockwell on Google Maps"
+            ></iframe>
+        </div>
+
+        <!-- Optional: quick actions -->
+        <div class="map-actions">
+            <a href="https://www.google.com/maps?q=14.631731,121.074992" target="_blank" rel="noopener">Open in Google Maps</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=14.631731,121.074992" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+    </section>
+
+    <section class="amenities-manual">
+        <h2 class="amenities-title">Amenities</h2>
+
+        <div class="hc-wrap">
+            <div class="hc" id="amenitiesHc">
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/lobby.png" alt="Amenities">
+                    <h3>Lobby</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/co-working.png" alt="Amenities">
+                    <h3>Co-working Space</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/shuttle.png" alt="Amenities">
+                    <h3>Shuttle Service</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/court.png" alt="Amenities">
+                    <h3>Multi-purpose Court</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/lawn.png" alt="Amenities">
+                    <h3>Great Lawn</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/pool.png" alt="Amenities">
+                    <h3>Swimming Pool</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/gym.png" alt="Amenities">
+                    <h3>Fitness Gym</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/arton/amenities/function.png" alt="Amenities">
+                    <h3>Function Room</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-inner fade-in-on-scroll">
+            <h2>See Arton up close</h2>
+            <p>Schedule a private viewing or request a brochure. Get availability, pricing, and payment options.</p>
+            <button class="cta-btn" id="ctaBtn" type="button" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Ready to Visit</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shaun's Website.</p>
+    </footer>
+
+    <script src="arton.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaun's Website</title>
+    <link rel="stylesheet" href="samanean.css">
+</head>
+<body>
+    <nav>
+    <div class="lugu">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <!-- simple 3 lines -->
+        <span></span><span></span><span></span>
+        </button>
+        <img src="./assets/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./property.html">Properties</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+    </ul>
+
+    <div class="cta">
+        <button class="button-nav" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="./index.html">Home</a>
+        <a href="./property.html">Properties</a>
+        <a href="./contact.html">Contact</a>
+        <button class="mobile-cta" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- background dimmer when menu is open -->
+    <div class="nav-dim" hidden></div>
+    </nav>
+
+    <section class="hero">
+        <figure class="hero-media">
+            <img src="./assets/samanean/samanean.png" alt="Exterior view of the property at sunset">
+        </figure>
+
+        <div class="hero-banner-text">
+            <span class="hero-eyebrow">THE</span>
+            <h1 class="hero-title">SAMANEAN</h1>
+            <p class="hero-sub"><span style="font-size:0.7em; vertical-align:top;">at</span> Paradise Farms</p>
+        </div>
+    </section>
+
+    <section class="desc">
+        <div class="intro-inner fade-in-on-scroll">
+            <p>
+            Experience refined living at Samanean in Paradise Farm Rockwell where sleek modern design meets serene living. Featuring spacious balcony units, future ready amenities, and a wellness inspired foyer, this distinguished residence offers exclusivity and comfort just steps away from Power Plant Mall and the Rockwell Club.            
+            </p>
+        </div>
+    </section>
+
+    <section class="facts " aria-label="Property facts">
+        <div class="facts-inner">
+            <!-- LEFT: 2x2 quick facts -->
+            <div class="facts-left fade-in-on-scroll">
+                <!-- 1) Property Size -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <!-- Icon slot -->
+                        <h3 class="fact-title">Property Size</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>110 hectares (271 acres)<br>2 Phases <br>469 residential lots</p>
+                    </div>
+                </article>
+
+                <!-- 2) Property Features -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">Property Features</h3>
+                    </div>
+                    <div class="fact-body">
+                        <ul class="fact-list">
+                            <li>Residential open lots</li>
+                            <li>2 recreational parks</li>
+                            <li>2 hectares of amenities</li>
+                            <li>15 meter-wide spine road</li>
+                            <li>Overhead power supply system</li>
+                            <li>100% Back-up power in common areas</li>
+                            <li>RFID security system</li>
+                        </ul>
+                    </div>
+                </article>
+
+
+                <!-- 4) Price Range -->
+                <article class="fact-card">
+                    <div class="fact-head">
+                        <h3 class="fact-title">Price Range</h3>
+                    </div>
+                    <div class="fact-body">
+                        <p>PHP 8.5M – 18M</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- RIGHT: Unit Types -->
+            <aside class="facts-right fade-in-on-scroll" aria-label="Unit types">
+                <header class="unit-header">
+                    <h3 class="unit-title">Lot Sizes</h3>
+                </header>
+
+                <ul class="unit-list">
+                    <li class="unit-row">
+                        <span class="unit-name"></span>
+                        <span class="unit-size">252 – 644 sqm</span>
+                        <span class="unit-ft">2,712 – 6,932 sqft</span>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <section class="units" id="the-arton">
+        <h1>The Samanean at Paradise Farms</h1>
+
+        <!-- Tab list -->
+        <div class="tabs" role="tablist" aria-label="Lots & Details">
+        <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-site" id="tab-site" data-tab="site">Site Dev't Plan</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-lots" id="tab-lots" data-tab="lots">Lot Types</button>
+        </div>
+
+        <!-- Panels -->
+        <div class="panels">
+
+        <!-- Site Dev’t Plan -->
+        <div class="panel is-active" role="tabpanel" id="panel-site" aria-labelledby="tab-site">
+            <img src="./assets/samanean/site.png" alt="Site development plan of The Samanean at Paradise Farms" class="hero-img">
+        </div>
+
+        <!-- Lot Types -->
+        <div class="panel" role="tabpanel" id="panel-lots" aria-labelledby="tab-lots">
+            <div class="grid">
+            <figure class="card">
+                <img src="./assets/samanean/200sqm.png" alt="Prime Lot plan">
+                <figcaption>200 sqm</figcaption>
+            </figure>
+            <figure class="card">
+                <img src="./assets/samanean/400sqm.png" alt="Premium Lot plan">
+                <figcaption>400 sqm</figcaption>
+            </figure>
+            </div>
+        </div>
+        </div>
+
+
+                <div class="image-title" id="interior-title"></div>
+                <div class="dots" id="interior-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location" id="location">
+    <h2>Visit Us</h2>
+
+    <div class="map-embed">
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1928.6237653002856!2d121.09072027339353!3d14.811359400724253!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397a5002801844d%3A0xec1b1a75bde8a3b1!2sThe%20Samanean%20at%20Paradise%20Farms!5e0!3m2!1sen!2sin!4v1756210584676!5m2!1sen!2sin"
+        class="gmap"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="The Samanean at Paradise Farms on Google Maps">
+        </iframe>
+    </div>
+
+    <div class="map-actions">
+        <a href="https://www.google.com/maps?q=14.8113594,121.0907203" target="_blank" rel="noopener">
+        Open in Google Maps
+        </a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=14.8113594,121.0907203" target="_blank" rel="noopener">
+        Get Directions
+        </a>
+    </div>
+    </section>
+
+
+
+    <section class="amenities-manual">
+        <h2 class="amenities-title">Amenities & Features</h2>
+
+        <div class="hc-wrap">
+            <div class="hc" id="amenitiesHc">
+                <article class="hc-card">
+                    <img src="./assets/samanean/amenities/ridge.png" alt="Amenities">
+                    <h3>Ridge View</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/samanean/amenities/play.png" alt="Amenities">
+                    <h3>Play Area</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/samanean/amenities/main.png" alt="Amenities">
+                    <h3>Main Spine Road</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/samanean/amenities/aerial.png" alt="Amenities">
+                    <h3>Aerial View</h3>
+                </article>
+
+                <article class="hc-card">
+                    <img src="./assets/samanean/amenities/aerial2.png" alt="Amenities">
+                    <h3>Aerial Phase 2</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-inner fade-in-on-scroll">
+            <h2>See Samanean up close</h2>
+            <p>Schedule a private viewing or request a brochure. Get availability, pricing, and payment options.</p>
+            <button class="cta-btn" id="ctaBtn" type="button" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Ready to Visit</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shaun's Website. All rights reserved.</p>
+    </footer>
+
+    <script src="arton.js"></script>
+</body>
+</html>

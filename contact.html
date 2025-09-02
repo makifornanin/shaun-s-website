@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaun's Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <nav>
+    <div class="lugu">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <!-- simple 3 lines -->
+        <span></span><span></span><span></span>
+        </button>
+        <img src="./assets/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./property.html">Properties</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+    </ul>
+
+    <div class="cta">
+        <button class="button-nav" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="./index.html">Home</a>
+        <a href="./property.html">Properties</a>
+        <a href="./contact.html">Contact</a>
+        <button class="mobile-cta" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- background dimmer when menu is open -->
+    <div class="nav-dim" hidden></div>
+    </nav>
+
+    <section class="last">
+        <div class="conti">
+            <div class="f">
+                <h1>Hi, I'm Shaun Ng</h1>
+                <p>I assist clients in finding the perfect condos and properties in Rockwell communities, not just in Makati but in other great locations as well. If you’re after a secure, stylish, and well-located home or a smart investment, I’ve got you covered.</p>
+                <button class="btn" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Book an Appointment</button>
+            </div>
+            <div class="s">
+                <img src="./assets/shaun.png" alt="Shaun Ng" class="shaun-img">
+            </div>    
+        </div>
+    </section>
+
+    <section class="mess">
+        <div class="cunti">
+            <div class="fp">
+                <img src="./assets/painting.png" alt="painting">
+                <div class="contact-item">
+                <span class="icons"><i class="fa-solid fa-phone"></i></span>
+                <span class="text">+63 9178 045 7883</span>
+                </div>
+                <div class="spacer"></div>
+                <div class="contact-item">
+                <span class="icon sx"><i class="fa-solid fa-envelope"></i></span>
+                <span class="text">shaunng@rockwell.com.ph</span>
+                <span class="text sec">shaunng@primaries.com.ph</span>
+                </div>
+            </div>
+
+            <div class="sp">
+                <h2>Still haven't found what you're looking for?</h2>
+                <div class="contact-form">
+                <form action="https://formsubmit.co/shaunng@primaries.com.ph" method="POST">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+
+                    <label for="mobile">Mobile</label>
+                    <input type="text" id="mobile" name="mobile" 
+                        inputmode="numeric" pattern="[0-9]*" 
+                        oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+
+                    <button type="submit">Submit</button>
+                </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shaun's Website.</p>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>

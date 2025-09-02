@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaun's Website</title>
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    <nav>
+    <div class="lugu">
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <!-- simple 3 lines -->
+        <span></span><span></span><span></span>
+        </button>
+        <img src="./assets/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./property.html">Properties</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+    </ul>
+
+    <div class="cta">
+        <button class="button-nav" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- mobile drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+        <a href="./index.html">Home</a>
+        <a href="./property.html">Properties</a>
+        <a href="./contact.html">Contact</a>
+        <button class="mobile-cta" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">Site View</button>
+    </div>
+
+    <!-- background dimmer when menu is open -->
+    <div class="nav-dim" hidden></div>
+    </nav>
+
+
+    <!-- hero section -->
+    <section class="hero">
+    <div class="bax">
+        <div class="cuntint">
+        <h1>Elevate Your Living Experience at Rockwell</h1>
+        <h3>Let’s find the perfect space for you in the city’s most prestigious community</h3>
+        <button type="button" class="hero-btn" data-text="Find Your Home" onclick="window.location.href='property.html'">
+        <span>Find Your Home</span>
+        </button>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- second section -->
+     <section class="second">
+        <div class="fade-in-on-scroll">
+        <h1>Welcome to Rockwell Land</h1>
+        <h3>Settle into a Rockwell neighborhood built to foster growth and prioritize your well-being</h3>
+        </div>
+        <div class="continir fade-in-on-scroll">
+            <div class="box">
+            <img src="./assets/arton.png" alt="property image" class="property">
+            
+            <div class="overlay">
+                <h2 class="title">The Arton</h3>
+                <p class="desc">The Arton combines city sophistication with lush open spaces for a refreshing high-rise lifestyle. Surrounded by greenery and complete amenities, it offers a serene escape from the busy city. Every detail is built to inspire balance and comfort.</p>
+            </div>
+            </div>
+            <div class="box">
+            <img src="./assets/edades.png" alt="property image" class="property">
+
+            <div class="overlay">
+                <h2 class="title">Edades West</h3>
+                <p class="desc">Edades West sets the standard for luxury living with sleek design, premium finishes, and exclusive amenities. Enjoy spacious residences with panoramic views in the heart of Rockwell Center. It’s elegance and convenience in one prestigious address.</p>
+            </div>
+            </div>
+            <div class="box">
+            <img src="./assets/vantage.png" alt="property image" class="property">
+
+            <div class="overlay">
+                <h2 class="title">The Vantage</h3>
+                <p class="desc">The Vantage blends modern design with everyday convenience, offering stunning skyline views. Its prime location keeps you close to shopping, dining, and entertainment, yet still a peaceful retreat. With stylish spaces and quality amenities, it’s perfect for urban living.</p>
+            </div>
+            </div>
+        </div>
+        
+        <div class="butun">
+        <button type="button" class="black-btn" data-text="All Properties" onclick="window.location.href='property.html'">
+        <span>All Properties</span>
+        </button>
+        </div>
+
+     </section>
+
+    <!-- third section -->
+    <section class="third" id="third">
+    <div class="pin">
+
+        <div class="lifestyle">
+        <div class="content">
+            <h2>Upscale Shopping & Dining on Your Doorstep</h2>
+            <p>Experience luxury shopping and gourmet dining steps from home at Power Plant Mall.</p>
+        </div>
+        <div class="media">
+            <video autoplay loop muted controls playsinline>
+            <source src="./assets/art.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+            </video>
+        </div>
+        </div>
+
+        <div class="lifestyle">
+        <div class="content">
+            <h2>Green, Relaxing Environment & Wellness Amenities</h2>
+            <p>Unwind with lush gardens, yoga decks, and wellness spaces designed for tranquility.</p>
+        </div>
+        <div class="media">
+            <video autoplay muted loop controls playsinline>
+            <source src="./assets/lrs.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+            </video>
+        </div>
+        </div>
+
+        <div class="lifestyle">
+        <div class="content">
+            <h2>Designed for Convenience, Security, and Lifestyle Excellence</h2>
+            <p>Live in a safe, master-planned community built for elegance and comfort.</p>
+        </div>
+        <div class="media">
+            <video autoplay loop muted controls playsinline>
+            <source src="./assets/eds.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+            </video>
+        </div>
+        </div>
+
+        <button class="bots" type="button" onclick="window.open('https://calendly.com/d/cv85-5kf-w7q/site-view', '_blank')">BOOK A SITE VIEW</button>
+    </div>
+    </section>
+
+    <section class="last">
+        <div class="fade-in-on-scroll baw">
+        <h1>See Why Rockwell Feels Like Home</h1>
+        <button type="button" class="explore-btn" onclick="window.location.href='property.html'"><span>Explore Properties</span></button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shaun's Website</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
